@@ -1,8 +1,8 @@
-from flask import Flask
+from flask import Flask, render_template
 
 app = Flask(__name__)
 
 
 @app.get("/")
 def index():
-    return "Satış Primi ve Motivasyon Sistemi"
+    return render_template("index.html")
