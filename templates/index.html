@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Satış Primi ve Motivasyon Sistemi</title>
+</head>
+<body>
+    <main>
+        <h1>Satış Primi ve Motivasyon Sistemi</h1>
+        <form id="sales-form" method="post" aria-label="Satış bilgileri">
+            <p>
+                <label for="name">Satış danışmanının adı</label>
+                <input id="name" name="name" type="text" required>
+            </p>
+            <p>
+                <label for="month">Satış ayı</label>
+                <input id="month" name="month" type="month" required>
+            </p>
+            <p>
+                <label for="target">Aylık satış hedefi (TL)</label>
+                <input id="target" name="target" type="number" min="0.01" step="0.01" required>
+            </p>
+            <p>
+                <label for="total-sales">Toplam satış (TL)</label>
+                <input id="total-sales" name="total_sales" type="number" min="0" step="0.01" required>
+            </p>
+            <p>
+                <label for="returns">İade ve iptaller (TL)</label>
+                <input id="returns" name="returns" type="number" min="0" step="0.01" required>
+            </p>
+            <button id="calculate-button" type="submit" disabled>Prim hesapla</button>
+        </form>
+    </main>
+</body>
+</html>
