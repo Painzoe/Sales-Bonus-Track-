@@ -1,7 +1,9 @@
 # Satış Primi ve Motivasyon Sistemi
 
 Satış danışmanlarının aylık hedeflerini, net satışlarını ve kazandıkları primleri
-takip etmek için geliştirilen bir üniversite projesi.
+takip etmek için geliştirilen bir proje.
+
+<img width="1170" height="801" alt="WhatsApp Image 2026-12-02 at 20 20 47" src="https://github.com/user-attachments/assets/86590589-ab4a-43f1-8344-636c773908c1" />
 
 ## Kurulum ve çalıştırma
 
@@ -40,8 +42,3 @@ Her iki POST isteği JSON nesnesi alır.
 }
 ```
 
-Kayıt nesnesi, doğrulanmış beş giriş alanı ile hesaplama sonucu alanlarını içerir.
-Aynı ayda ad karşılaştırılırken baştaki ve sondaki boşluklar ve harf büyüklüğü
-yok sayılır. Hata gövdesi `{"error":"Türkçe hata mesajı"}` biçimindedir.
-Geçersiz giriş veya bozuk JSON için `400`, JSON olmayan içerik türü için
-`415`, mükerrer kayıt için `409`, saklama hatası için `500` kullanılır.
