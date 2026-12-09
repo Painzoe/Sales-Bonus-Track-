@@ -15,7 +15,20 @@ takip etmek için geliştirilen bir proje.
 4. Sunucuyu çalıştırın: `python -m flask --app app run`
 5. Tarayıcıda `http://127.0.0.1:5000/` adresini açın.
 
-## Planlanan API sözleşmesi
+## Prim kuralları
+
+Kurallar `calculator.py` dosyasının başındaki tabloda durur.
+
+- Net satış = toplam satış − iade ve iptaller
+- Hedef gerçekleştirme (%) = net satış / hedef × 100
+- Komisyon oranı: %100 ve üzeri için %2, %90–%100 arası için %1, %90 altı için %0
+- Prim = net satış × komisyon oranı
+- Ek prim = hedefi aşan tutarın %2,5'i
+- Toplam prim = prim + ek prim
+
+Kayıtlar proje klasöründeki `records.json` dosyasında saklanır.
+
+## API sözleşmesi
 
 - `GET /` ana sayfayı gösterir.
 - `POST /api/calculate` hesaplama sonucunu `200` ile döndürür.

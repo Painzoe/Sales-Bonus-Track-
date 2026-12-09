@@ -30,8 +30,45 @@
                 <input id="returns" name="returns" type="number" min="0" step="0.01" required>
             </p>
             <button id="calculate-button" type="submit" disabled>Prim hesapla</button>
+            <button id="save-button" type="button" disabled>Hesapla ve kaydet</button>
             <p id="form-status" role="status"></p>
         </form>
+
+        <section id="result" aria-label="Hesaplama sonucu" hidden>
+            <h2>Sonuç</h2>
+            <dl>
+                <dt>Net satış</dt>
+                <dd id="result-net-sales"></dd>
+                <dt>Hedef gerçekleştirme</dt>
+                <dd id="result-achievement"></dd>
+                <dt>Komisyon oranı</dt>
+                <dd id="result-commission-rate"></dd>
+                <dt>Prim</dt>
+                <dd id="result-bonus"></dd>
+                <dt>Ek prim</dt>
+                <dd id="result-extra-bonus"></dd>
+                <dt>Toplam prim</dt>
+                <dd id="result-total-bonus"></dd>
+            </dl>
+            <p id="result-motivation"></p>
+        </section>
+
+        <section aria-label="Kayıtlar">
+            <h2>Kayıtlar</h2>
+            <p id="records-empty">Henüz kayıt yok.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Danışman</th>
+                        <th>Ay</th>
+                        <th>Net satış</th>
+                        <th>Hedef gerçekleştirme</th>
+                        <th>Toplam prim</th>
+                    </tr>
+                </thead>
+                <tbody id="records-body"></tbody>
+            </table>
+        </section>
     </main>
     <script src="{{ url_for('static', filename='script.js') }}"></script>
 </body>
