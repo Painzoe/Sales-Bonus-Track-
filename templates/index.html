@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Satış Primi ve Motivasyon Sistemi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
     <main>
@@ -32,6 +33,19 @@
             <button id="calculate-button" type="submit" disabled>Prim hesapla</button>
             <p id="form-status" role="status"></p>
         </form>
+        <section aria-labelledby="summary">
+            <h2 id="summary">Aylık prim özeti</h2>
+            <p>Hedef gerçekleşme oranı <strong id="achievement">—</strong></p>
+            <progress aria-label="Hedef ilerlemesi" max="100" value="0"></progress>
+            <dl>
+                <div><dt>Net satış</dt><dd id="net_sales">—</dd></div>
+                <div><dt>Prim oranı</dt><dd id="commission_rate">—</dd></div>
+                <div><dt>Temel prim</dt><dd id="bonus">—</dd></div>
+                <div><dt>Performans primi</dt><dd id="extra_bonus">—</dd></div>
+                <div><dt>Toplam prim</dt><dd id="total_bonus">—</dd></div>
+            </dl>
+            <button id="save" disabled>Kaydet</button>
+        </section>
     </main>
     <script src="{{ url_for('static', filename='script.js') }}"></script>
 </body>
